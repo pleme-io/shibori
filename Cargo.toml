@@ -1,6 +1,6 @@
 [package]
 name = "shibori"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 rust-version = "1.89.0"
 description = "Shibori (絞り) — narrowing a candidate list down to what was meant. Optimal-alignment fuzzy subsequence scoring with a TYPED contract: smart-case vs insensitive, whitespace-split vs whole-needle. Extracted because two fleet crates shipped the same signature with contradictory contracts and both test suites were green."

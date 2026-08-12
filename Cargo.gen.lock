@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "cargo_lock_sha256": "a1591782239473489793fce5d72dbbfa8a76946e6aa67a3a1efb0010b9a2ddcd",
+  "cargo_lock_sha256": "467bbb824c01bbdcc33ae0e97460ac7be1159b5129acc2d473f9799ff19a5245",
   "manifest_sha256": {
-    "Cargo.toml": "39e9dbe534537ff42d43599ee628f5295cb823b6610a63fb3a5034eec38e0edc"
+    "Cargo.toml": "5b82c110bb4ce754cb98d03f33c47e77c61a833c0fc3bf46b3102acb6a382b23"
   },
   "target_resolves": {
     "base": {
-      "shibori-0.1.0": {
+      "shibori-0.1.1": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -34,7 +34,7 @@
     }
   },
   "per_crate": {
-    "shibori-0.1.0": {
+    "shibori-0.1.1": {
       "edition": "2024",
       "lib_target": {
         "name": "shibori",
