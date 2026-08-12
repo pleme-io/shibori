@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "cargo_lock_sha256": "a1591782239473489793fce5d72dbbfa8a76946e6aa67a3a1efb0010b9a2ddcd",
+  "manifest_sha256": {
+    "Cargo.toml": "39e9dbe534537ff42d43599ee628f5295cb823b6610a63fb3a5034eec38e0edc"
+  },
+  "target_resolves": {
+    "base": {
+      "shibori-0.1.0": {
+        "runtime_dependencies": [],
+        "build_dependencies": [],
+        "features": []
+      }
+    },
+    "targets": {
+      "aarch64-apple-darwin": {
+        "overrides": {}
+      },
+      "aarch64-unknown-linux-gnu": {
+        "overrides": {}
+      },
+      "aarch64-unknown-linux-musl": {
+        "overrides": {}
+      },
+      "x86_64-apple-darwin": {
+        "overrides": {}
+      },
+      "x86_64-unknown-linux-gnu": {
+        "overrides": {}
+      },
+      "x86_64-unknown-linux-musl": {
+        "overrides": {}
+      }
+    }
+  },
+  "per_crate": {
+    "shibori-0.1.0": {
+      "edition": "2024",
+      "lib_target": {
+        "name": "shibori",
+        "path": "src/lib.rs"
+      }
+    }
+  },
+  "git_nar_sha256": {},
+  "flake_metadata": {}
+}

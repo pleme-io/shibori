@@ -1,0 +1,19 @@
+[package]
+name = "shibori"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89.0"
+description = "Shibori (絞り) — narrowing a candidate list down to what was meant. Optimal-alignment fuzzy subsequence scoring with a TYPED contract: smart-case vs insensitive, whitespace-split vs whole-needle. Extracted because two fleet crates shipped the same signature with contradictory contracts and both test suites were green."
+homepage = "https://github.com/pleme-io/shibori"
+repository = "https://github.com/pleme-io/shibori"
+readme = "README.md"
+license = "MIT"
+categories = ["algorithms", "text-processing"]
+keywords = ["fuzzy", "matching", "picker", "search", "ranking"]
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+
+[dependencies]
